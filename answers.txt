@@ -5,3 +5,8 @@ Answer: We may want to use Git in order to have version control, collaborate wit
 Q2: What field could data science be applied to? Give an Example.
 
 Answer: One field data science can be applied to is healthcare. It can be used to analyze patient records and medical imaging to predict diseases.
+
+Q3: What is the difference between Merging and Rebasing?
+
+Answer: Merging combines branches and preserves their history with a merge commit, while rebasing rewrites commit history to create a cleaner, linear sequence of changes.
+
